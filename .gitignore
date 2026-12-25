@@ -1,0 +1,11 @@
+# llama/ holds our llama-server scripts (tracked) plus local models and the
+# build directory (ignored). llama.cpp itself is a submodule in third_party/.
+/llama/*
+!/llama/*.sh
+
+# Editor and OS files
+.DS_Store
+Thumbs.db
+*.swp
+.idea/
+.vscode/

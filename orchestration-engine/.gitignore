@@ -1,0 +1,17 @@
+# CMake build output and local presets
+build/
+build*/
+CMakeUserPresets.json
+
+# Generated tooling files
+compile_commands.json
+.cache/
+.clangd/
+
+# Editor files
+.vscode/
+.idea/
+
+# Model weights and local secrets
+*.gguf
+.env
