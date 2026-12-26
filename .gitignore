@@ -9,3 +9,10 @@ Thumbs.db
 *.swp
 .idea/
 .vscode/
+
+# sqlite stuff
+data/
+*.db
+*.db-wal
+*.db-shm
+*.db-journal
