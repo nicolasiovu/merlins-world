@@ -15,3 +15,6 @@ compile_commands.json
 # Model weights and local secrets
 *.gguf
 .env
+
+# local planning / scratch files
+plans/
