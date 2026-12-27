@@ -13,7 +13,7 @@ cd "$(dirname "$0")"
 MODEL="${MODEL:-Qwen3-4B-Q4_K_M.gguf}"
 HOST="${HOST:-127.0.0.1}"
 PORT="${PORT:-8080}"
-CTX="${CTX:-8192}"          # total context across all slots
+CTX="${CTX:-10240}"         # total context across all slots
 PARALLEL="${PARALLEL:-2}"   # concurrent slots; each gets CTX / PARALLEL
 NGL="${NGL:-99}"            # layers on GPU; lower if you run out of VRAM
 REASONING="${REASONING:-off}"  # Qwen3 thinking mode; off keeps replies short and fast
